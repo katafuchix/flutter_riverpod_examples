@@ -3,6 +3,7 @@ import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:go_router/go_router.dart';
 
 import '../screen/main_page.dart';
+import '../screen/counter/counter_screen.dart';
 
 /*
 import '../screen/cocktail_search/cocktail_search.screen.dart';
@@ -20,7 +21,7 @@ final router = GoRouter(initialLocation: '/', observers: [
     path: '/',
     builder: (context, state) => const MainPage(),
   ),
-/*  GoRoute(
+  GoRoute(
     path: '/counter',
     pageBuilder: (context, state) {
       return CupertinoPage(
@@ -29,6 +30,7 @@ final router = GoRouter(initialLocation: '/', observers: [
       );
     },
   ),
+/*
   GoRoute(
     path: '/user',
     pageBuilder: (context, state) {
