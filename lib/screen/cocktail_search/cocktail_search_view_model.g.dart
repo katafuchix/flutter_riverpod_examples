@@ -34,7 +34,7 @@ final class CocktailSearchViewModelProvider
 }
 
 String _$cocktailSearchViewModelHash() =>
-    r'43445f24041a45552ffeaccbb7f863b8d859a0e5';
+    r'85fa4e72d9f712fff38da06ca3c6a26e12216d52';
 
 abstract class _$CocktailSearchViewModel extends $AsyncNotifier<List<Drink>?> {
   FutureOr<List<Drink>?> build();

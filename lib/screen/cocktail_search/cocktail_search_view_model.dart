@@ -12,14 +12,16 @@ class CocktailSearchViewModel extends _$CocktailSearchViewModel {
   FutureOr<List<Drink>?> build() {
     // 初期状態ではデータを取得しない
     return null;
-    //return ref.read(cocktailRepositoryProvider).searchCocktail(searchWord: '');
   }
 
-  Future<void> fetchCockatis({required String searchWord}) async {
+  Future<void> searchCocktail(String searchWord) async {
+    if (state.isLoading) return;
+
     state = const AsyncLoading();
 
     state = await AsyncValue.guard(() {
-      return ref.read(cocktailRepositoryProvider).searchCocktail(searchWord: searchWord);
+      return ref.read(cocktailRepositoryProvider)
+          .searchCocktail(searchWord: searchWord);
     });
   }
 }
