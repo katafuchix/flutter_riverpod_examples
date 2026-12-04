@@ -29,6 +29,7 @@ class MyApp extends StatelessWidget {
         // builder を使って MaterialApp.router を定義
         builder: (context, child) {
           return MaterialApp.router(
+            debugShowCheckedModeBanner: false, // DEBUG表示
             builder: FlutterSmartDialog.init(),
             title: 'Flutter Demo',
             localizationsDelegates: const [
