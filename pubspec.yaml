@@ -47,6 +47,7 @@ dependencies:
   json_serializable: ^6.15.2
   dio: ^5.11.1
   cached_network_image: ^4.0.3
+  result_dart: ^2.2.0
 
 dev_dependencies:
   flutter_test:

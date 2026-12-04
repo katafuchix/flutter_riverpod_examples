@@ -6,6 +6,8 @@ import '../screen/main_page.dart';
 import '../screen/counter/counter_screen.dart';
 import '../screen/user/user_screen.dart';
 import '../screen/cocktail_search/cocktail_search_screen.dart';
+import '../screen/products/products_screen.dart';
+import '../screen/weather/weather_screen.dart';
 
 /*
 import '../screen/cocktail_search/cocktail_search.screen.dart';
@@ -51,7 +53,7 @@ final router = GoRouter(initialLocation: '/', observers: [
       );
     },
   ),
-  /*
+
   GoRoute(
     path: '/products',
     pageBuilder: (context, state) {
@@ -61,6 +63,7 @@ final router = GoRouter(initialLocation: '/', observers: [
       );
     },
   ),
+  /*
   GoRoute(
     path: '/job_board',
     pageBuilder: (context, state) {
@@ -70,6 +73,7 @@ final router = GoRouter(initialLocation: '/', observers: [
       );
     },
   ),
+  */
   GoRoute(
     path: '/weather',
     pageBuilder: (context, state) {
@@ -78,5 +82,5 @@ final router = GoRouter(initialLocation: '/', observers: [
         child: const WeatherScreen(),
       );
     },
-  ),    */
+  ),
 ]);

@@ -143,16 +143,7 @@ class CocktailSearchPageState
           : const Text('検索'),
     );
   }
-/*
-こういう書き方もあり
-@riverpod
-bool isSearchButtonEnabled(Ref ref) {
-  final searchWord = ref.watch(cocktailSearchWordProvider);
-  final state = ref.watch(cocktailSearchViewModelProvider);
 
-  return searchWord.trim().isNotEmpty && !state.isLoading;
-}
- */
   // カクテルのリスト表示
   Widget _buildListView(
       BuildContext context, List<Drink> results, bool isLoadingMore) {
@@ -187,3 +178,4 @@ bool isSearchButtonEnabled(Ref ref) {
     );
   }
 }
+
