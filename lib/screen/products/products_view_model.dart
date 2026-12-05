@@ -1,4 +1,3 @@
-import 'package:result_dart/result_dart.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 import 'model/product.dart';

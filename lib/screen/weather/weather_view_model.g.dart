@@ -33,7 +33,7 @@ final class WeatherViewModelProvider
   WeatherViewModel create() => WeatherViewModel();
 }
 
-String _$weatherViewModelHash() => r'dcd4383c6e12675f647215c8b0456360b4522e77';
+String _$weatherViewModelHash() => r'22905cd922a779dbe5923ae7734c3436fbbd0955';
 
 abstract class _$WeatherViewModel extends $AsyncNotifier<Weather?> {
   FutureOr<Weather?> build();
